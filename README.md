@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="figures/logo.png" alt="InstantSurfer logo: a noodle-packet with a brain made of instant noodles" width="300">
+  <img src="https://raw.githubusercontent.com/oulap/InstantSurfer/main/figures/logo.png" alt="InstantSurfer logo: a noodle-packet with a brain made of instant noodles" width="300">
 </p>
 
 # InstantSurfer
@@ -8,7 +8,7 @@
 InstantSurfer is a multi-task neural network that predicts segmentations, image
 reconstructions, and cortical surfaces from any MRI scan.
 
-![Network overview](figures/network.png)
+![Network overview](https://raw.githubusercontent.com/oulap/InstantSurfer/main/figures/network.png)
 
 ## Installation
 
@@ -144,7 +144,7 @@ export INSTANTSURFER_DATA_DIR=/path/to/data_v1.0
 
 ## Usage
 
-![Output overview](figures/overview.png)
+![Output overview](https://raw.githubusercontent.com/oulap/InstantSurfer/main/figures/overview.png)
 
 There are two subcommands; `session` can also combine earlier `run` outputs.
 
@@ -210,6 +210,6 @@ Questions, ideas and general discussion go in
 ## License
 
 The code and model weights are released under the
-[MGB Open Access License 1.0](LICENSE), for non-commercial research use only. InstantSurfer is
+[MGB Open Access License 1.0](https://github.com/oulap/InstantSurfer/blob/main/LICENSE), for non-commercial research use only. InstantSurfer is
 not cleared for clinical use. The FreeSurfer files in the downloaded data keep their own license;
-see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+see [THIRD_PARTY_NOTICES.md](https://github.com/oulap/InstantSurfer/blob/main/THIRD_PARTY_NOTICES.md).
