@@ -24,7 +24,7 @@ DATA_VERSION = "data_v1.0"
 # cache dir. If DATA_URL is emptied, the package still works when pointed at a
 # local copy via --data-dir or the INSTANTSURFER_DATA_DIR environment variable.
 DATA_URL = "https://huggingface.co/oulapu/InstantSurfer/resolve/v1.0/data_v1.0.tar.gz"
-DATA_SHA256 = "572feb860f991909bebf3b6d62243e95cba1ef6a848b507cf698bd03e865c6b9"
+DATA_SHA256 = "da62b6e21b5e795f14148dbb1de21c7dda6f00d945017f751eaa3fb5e55a1ebc"
 
 # Subdirectories we expect to find inside a valid data directory.
 _EXPECTED_SUBDIRS = ("fsaverage", "models", "np", "misc")
