@@ -121,7 +121,7 @@ instantsurfer run --i in/ --o out/ --device cpu
 ```
 
 To use an NVIDIA GPU, change `--device cpu` to `--device cuda` if the PyTorch
-check printed `True`. The first run downloads about 1.7 GB of
+check printed `True`. The first run downloads about 1.2 GB of
 [model and atlas data](#model--atlas-data) unless you supply a local copy.
 
 ## Model / atlas data

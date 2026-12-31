@@ -1,10 +1,10 @@
 """InstantSurfer: multi-task MRI segmentation, reconstruction, and surface prediction."""
 
 # PEP 440 distribution version (used by the packaging metadata).
-__version__ = "0.1.0b0"
+__version__ = "1.0"
 
 # Human-readable release tag, written into logs and output files.
-RELEASE = "InstantSurferBeta-2026-08-06"
+RELEASE = "InstantSurfer-1.0"
 
 
 def configure_cuda_allocator():
