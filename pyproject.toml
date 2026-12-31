@@ -1,0 +1,51 @@
+[build-system]
+# setuptools>=77 for PEP 639 license metadata (license, license-files)
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "instantsurfer"
+description = "Multi-task neural network for MRI segmentation, reconstruction, and cortical surface prediction."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "LicenseRef-MGB-Open-Access-1.0"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "FREESURFER_LICENSE.txt"]
+authors = [
+    { name = "InstantSurfer developers" },
+]
+keywords = ["MRI", "neuroimaging", "segmentation", "cortical surfaces", "FreeSurfer", "deep learning"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+dynamic = ["version"]
+dependencies = [
+    "torch>=1.13",
+    "numpy",
+    "scipy",
+    "nibabel",
+]
+
+[project.urls]
+Homepage = "https://github.com/oulap/InstantSurfer"
+Source = "https://github.com/oulap/InstantSurfer"
+Issues = "https://github.com/oulap/InstantSurfer/issues"
+Discussions = "https://github.com/oulap/InstantSurfer/discussions"
+
+[project.scripts]
+instantsurfer = "InstantSurfer.cli:main"
+
+[project.optional-dependencies]
+dev = ["build", "twine"]
+
+[tool.setuptools]
+package-dir = {"" = "python"}
+packages = ["InstantSurfer"]
+
+[tool.setuptools.dynamic]
+version = {attr = "InstantSurfer.__version__"}
