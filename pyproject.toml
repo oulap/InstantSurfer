@@ -7,7 +7,7 @@ build-backend = "setuptools.build_meta"
 name = "instantsurfer"
 description = "Multi-task neural network for MRI segmentation, reconstruction, and cortical surface prediction."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.8"
 license = "LicenseRef-MGB-Open-Access-1.0"
 license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "FREESURFER_LICENSE.txt"]
 authors = [
@@ -25,7 +25,7 @@ classifiers = [
 ]
 dynamic = ["version"]
 dependencies = [
-    "torch>=1.13",
+    "torch>=2.1",
     "numpy",
     "scipy",
     "nibabel",
