@@ -8,6 +8,8 @@
 InstantSurfer is a multi-task neural network that predicts segmentations, image
 reconstructions, and cortical surfaces from any MRI scan.
 
+**Paper:** [Population brain anatomy from heterogeneous imaging](https://doi.org/10.64898/2026.12.30.777611) (bioRxiv, 2026)
+
 ![Network overview](https://raw.githubusercontent.com/oulap/InstantSurfer/main/figures/network.png)
 
 ## Installation
@@ -206,6 +208,21 @@ Use `--threads -1` to use all available cores (careful not to abuse cluster node
 Questions, ideas and general discussion go in
 [GitHub Discussions](https://github.com/oulap/InstantSurfer/discussions). Please use
 [Issues](https://github.com/oulap/InstantSurfer/issues) for bug reports.
+
+## Citation
+
+If you use InstantSurfer, please cite our [bioRxiv preprint](https://doi.org/10.64898/2026.12.30.777611):
+
+```bibtex
+@article{puonti_instantsurfer,
+  title   = {Population brain anatomy from heterogeneous imaging},
+  author  = {Puonti, Oula and Nielsen, Jesper D. and Zemlyanker, Dina and Williams-Ramirez, Jonathan and Cerri, Stefano and Munk, Asbj{\o}rn and Billot, Benjamin and Zhou, Zhen and Siebner, Hartwig R. and Thielscher, Axel and Nielsen, Mads and Alexander, Daniel C. and Rosen, Matthew S. and Aganj, Iman and Sorby-Adams, Annabel and Kimberly, W. Taylor and Iglesias, Juan Eugenio},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.12.30.777611},
+  url     = {https://doi.org/10.64898/2026.12.30.777611}
+}
+```
 
 ## License
 
